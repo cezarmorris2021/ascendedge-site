@@ -73,3 +73,16 @@ input, textarea {
   background: #020617;
   color: #e5e7eb;
 }
+
+/* Keep package cards aligned and usable on narrow screens. */
+.nav a, #contact a { color: #93c5fd; }
+a:focus-visible { outline: 3px solid #93c5fd; outline-offset: 3px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.cta-row a { text-decoration: none; }
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#contact a { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .container { padding: 16px; }
+  .grid-2, .grid-3 { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding: 20px; }
+}
